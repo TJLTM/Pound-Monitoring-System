@@ -1,8 +1,10 @@
+#include <Adafruit_HX711.h>
 #include <Wire.h>
 #include <ESP8266WiFi.h>
 #include <SPI.h>
 #include <SD.h>
 #include <AsyncMqtt_Generic.h>
+
 
 
 #ifndef STASSID
